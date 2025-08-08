@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <section id="home" class="bg-[url(./src/bg.jpg)] bg-cover bg-center bg-no-repeat rounded-md h-screen">
+        <div class="grid grid-cols-4 pt-30 text-center ">
+            <div class="col-span-2 col-start-2 flex flex-col justify-center shadow-xl p-10 rounded-4xl bg-black/30">
+                <img src="https://cdn.sanity.io/images/9kdepi1d/production/65c832d202a503b15d99e628f4313782f3ef50db-300x62.png"
+                    alt="Kodluyoruz-logo" class="rounded" />
+                <p class="text-3xl font-medium text-slate-900 ">
+                    Merhaba, <strong><span id="myName" class="text-amber-500 text-3xl text-center"></span></strong>! Hoş geldin!
+                </p>
+                <div id="myClock" class="clock text-amber-500  text-5xl font-extrabold " onload="showTime()"></div>
+                <p class="text-3xl font-small text-slate-900">tarihinde <strong class="code">Kodluyoruz Frontend Web Development Patikası</strong>'nın
+                Javascript bölümü 1. ödevindesiniz.</p>
+            </div>
+        </div>
+        <script src="./script.js"></script>
+    </section>
+  </body>
+</html>
